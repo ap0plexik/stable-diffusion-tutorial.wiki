@@ -17,8 +17,10 @@ So, in their pursuit of better cat pictures, some wizard came into the court sai
 
 ![super-smart wizard](https://user-images.githubusercontent.com/126210105/221252050-c48789d3-d557-440f-a9d8-b9706641de02.png)
 
-
 So they did just that. They showed the computer cat pictures and then they told it to look at random image and say if it was a cat or not.  At first computer sucked, but they tortured it every time it was wrong, so it got better. 
+
+![computer-training](https://user-images.githubusercontent.com/126210105/221263237-ab41edda-82ae-4864-8fab-30ac5bcb65b0.png)
+
 
 Then they did this with tons of words and tons of pictures and the computer actually got pretty good at it.
 
