@@ -1,9 +1,5 @@
 
-# WTF is AI 
-
-It's actually not that hard to understand if you get the nerds and diagrams and symbols like `∰ = ∜⋔∄⅀` out of the way. 
-
-## A Fairy Tale 
+# A Fairy Tale 
 
 Once Upon a Time, most computer programs are written like this: 
 ```
